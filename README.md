@@ -4,14 +4,18 @@ Visor de archivos **Markdown (`.md`, `.txt`) con soporte matemático LaTeX** dis
 
 ## Características
 - **Explorador de archivos integrado:** Escanea la raíz (`/`) de la memoria de la calculadora en busca de archivos `.md` y `.txt`, e incluye una demo integrada.
-- **Soporte para archivos de hasta 24 KB** con normalización automática de UTF-8 (tildes y `ñ` en español).
+- **Soporte para archivos de hasta 24 KB** con normalización automática de UTF-8 (tildes, `ñ`, guiones y comillas tipográficas).
 - **Markdown:** Encabezados (`#`, `##`, `###`) con soporte de ecuaciones inline, listas (`- `, `* `), citas (`> `), separadores (`---`), tablas con cuadrícula y limpieza de `**negrita**`/`*cursiva*`.
-- **Matemáticas LaTeX (`$...$` y `$$...$$`):**
-  - Fracciones `\frac{a}{b}`, raíces `\sqrt{...}`, superíndices (`^`), subíndices (`_`), `\vec{...}`, `\tilde{...}`, `\text{...}`.
-  - Símbolos vectoriales dibujados desde cero: `\sum` (con límites apilados), `\int`, `\pi`, `\pm`, `\infty`, `\chi`, `\omega`, `\varepsilon`, `\nabla`, `\hbar`, `\lambda`, `\mu`, `\uparrow`, `\downarrow`.
+- **Matemáticas LaTeX (`$...$` y `$$...$$`, una línea y multilínea):**
+  - **Estructuras con cálculo dinámico de altura (sin solapamientos):** Fracciones anidadas (`\frac`, `\dfrac`, `\tfrac`), raíces cuadradas y $n$-ésimas (`\sqrt{...}`, `\sqrt[n]{...}`), coeficientes binomiales (`\binom`), subíndices/superíndices apilados (`x_0^2`, `\chi_1^{(1)}`, comandos sin llaves como `e^{-\alpha}`).
+  - **Operadores grandes con límites:** `\sum`, `\prod`, `\int`, `\iint`, `\iiint`, `\oint` y `\lim_{...}`.
+  - **Matrices y funciones a trozos:** `\begin{pmatrix}`, `\begin{bmatrix}`, `\begin{vmatrix}`, `\begin{Bmatrix}`, `\begin{matrix}`, `\begin{cases}` y `\begin{aligned}`.
+  - **Funciones matemáticas estándar:** Trigonométricas (`\sin`, `\cos`, `\tan`, `\cot`, `\sec`, `\csc`, `\arcsin`, `\arccos`, `\arctan`), hiperbólicas (`\sinh`, `\cosh`, `\tanh`, `\coth`), logarítmicas/exponenciales (`\ln`, `\log`, `\lg`, `\exp`) y algebraicas (`\max`, `\min`, `\sup`, `\inf`, `\det`, `\dim`, `\gcd`, `\deg`, `\ker`, `\arg`, `\Re`, `\Im`, `\mod`).
+  - **Acentos y estilos:** `\vec`, `\hat`/`\widehat`, `\tilde`/`\widetilde`, `\bar`/`\overline`, `\underline`, `\dot`, `\ddot`, `\text`, `\mathrm`, `\mathbf`, `\mathit`, `\mathcal`, `\mathbb`, `\operatorname`.
+  - **Símbolos vectoriales:** Letras griegas minúsculas y mayúsculas (`\alpha`–`\omega`, `\Delta`, `\Sigma`, `\Omega`, `\Pi`, `\Phi`, `\Psi`, `\Gamma`, `\Lambda`, `\Theta`), cálculo (`\partial`, `\nabla`, `\hbar`, `\infty`), relaciones (`\leq`, `\geq`, `\neq`, `\equiv`, `\approx`, `\propto`, `\perp`, `\angle`), conjuntos/lógica (`\forall`, `\exists`, `\in`, `\notin`, `\subset`, `\subseteq`, `\cup`, `\cap`, `\emptyset`), operadores (`\pm`, `\mp`, `\cdot`, `\times`, `\div`, `\oplus`, `\otimes`, `\circ`) y flechas (`\to`, `\leftarrow`, `\leftrightarrow`, `\implies`, `\iff`, `\mapsto`, `\uparrow`, `\downarrow`).
 
 ## Instalación y Uso
-1. Descarga `MdMathView.g1a` desde la sección **Releases** (`v0.1`).
+1. Descarga o compila `MdMathView.g1a`.
 2. Conecta tu Casio fx-9750GIII al PC por USB y selecciona **USB Flash**.
 3. Copia `MdMathView.g1a` y tus archivos `.md` directamente en la **raíz** de la calculadora.
 4. Desconecta de forma segura y abre **MdMathView** desde el menú principal.
